@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-so3"
+version = "0.1.0"
+description = "Exact low-multiplication SO(3) Clebsch-Gordan layers, MACE degree-2 contractions, and bilinear vacancy catalysis"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Wenkai Han", email = "wenkaihann@gmail.com"},
+]
+keywords = ["SO(3)", "equivariant", "Clebsch-Gordan", "e3nn", "MACE", "tensor-decomposition", "Strassen", "bilinear"]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+  "torch>=2.1",
+  "e3nn>=0.5",
+  "mpmath>=1.3",
+  "sympy>=1.11",
+]
+
+[project.urls]
+Homepage = "https://github.com/wenkaihan-n/fast-so3"
+Repository = "https://github.com/wenkaihan-n/fast-so3"
+
+[tool.setuptools.packages.find]
+include = ["fast_so3*"]
